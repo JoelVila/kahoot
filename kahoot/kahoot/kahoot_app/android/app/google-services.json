@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "846073096819",
+    "firebase_url": "https://kahoot-app-b8ce3-default-rtdb.firebaseio.com",
+    "project_id": "kahoot-app-b8ce3",
+    "storage_bucket": "kahoot-app-b8ce3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:846073096819:android:a55de961d17b5be2571806",
+        "android_client_info": {
+          "package_name": "com.example.kahoot_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc339tdg7qtKHIeVo7YUvHoyRVsou2PBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
